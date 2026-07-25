@@ -1,0 +1,23 @@
+{
+  "guests": [
+    { "fullName": "Priya Sharma", "preferredLanguage": "hi", "loyaltyTier": "Platinum", "roomNumber": "812", "reservationCode": "RES-8842", "profession": "Software Engineer", "tripPurpose": "Leisure", "history": [
+      { "type": "Spa", "description": "Swedish massage and sauna relaxation", "date": "3 months ago", "rating": 5 },
+      { "type": "Dining", "description": "Japanese tasting dinner at Sakura", "date": "2 months ago", "rating": 4 },
+      { "type": "Activity", "description": "Rooftop sunset yoga session", "date": "1 month ago", "rating": 4 }
+    ] },
+    { "fullName": "James Carter", "preferredLanguage": "en", "loyaltyTier": "Gold", "roomNumber": "204", "reservationCode": "RES-1190", "profession": "Sales Executive", "tripPurpose": "Business", "history": [
+      { "type": "Dining", "description": "Business breakfast at the Garden Cafe", "date": "4 months ago", "rating": 4 },
+      { "type": "Spa", "description": "Express facial before evening meetings", "date": "2 months ago", "rating": 3 },
+      { "type": "Activity", "description": "Airport shuttle convenience request", "date": "1 month ago", "rating": 5 }
+    ] },
+    { "fullName": "Akira Tanaka", "preferredLanguage": "ja", "loyaltyTier": "Silver", "roomNumber": "515", "reservationCode": "RES-3327", "profession": "Chef", "tripPurpose": "Leisure", "history": [
+      { "type": "Dining", "description": "Chef's tasting menu at Olive Terrace", "date": "3 months ago", "rating": 5 },
+      { "type": "Spa", "description": "Hot stone therapy experience", "date": "2 months ago", "rating": 4 },
+      { "type": "Activity", "description": "Botanical garden walk", "date": "1 month ago", "rating": 5 }
+    ] }
+  ],
+  "staffUsers": [
+    { "username": "manager", "fullName": "Morgan Ellis", "role": "Manager", "defaultPassword": "Staff@123" },
+    { "username": "frontdesk", "fullName": "Dana Reyes", "role": "FrontDesk", "defaultPassword": "Staff@123" }
+  ]
+}
